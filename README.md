@@ -225,8 +225,7 @@ The project uses a web-based development environment and digital signal-processi
 The technology stack should be documented according to the actual implementation.
 
 - **Development environment:** Google AI Studio
-- **Programming language:** [Add actual language]
-- **Frontend framework:** [Add actual framework]
+- **Programming language:** Typescript
 - **Signal processing:** Fourier Transform, Hilbert Transform, modulation and demodulation algorithms
 - **Visualization:** Time-domain and frequency-domain signal plots
 - **Version control:** Git and GitHub
