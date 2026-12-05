@@ -418,7 +418,7 @@ communication-systems-simulator/
 
 ## 12. Contributors
 
-**Project Team:** [Add team name or group number]
+**Project Team:**
 
 | Contributor     | Assigned Module                 |
 | --------------- | ------------------------------- |
@@ -437,4 +437,3 @@ communication-systems-simulator/
 **Development Environment:** Google AI Studio
 
 *This project is intended for educational and experimental purposes. Its simulations are designed to demonstrate communication-system principles and may use simplified models compared with real-world communication hardware.*
->>>>>>> f289268c297cf24c53682c950b30d47ef05ed21f
