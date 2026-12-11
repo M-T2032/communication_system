@@ -701,7 +701,7 @@ export default function App() {
   const navTabs = [
     { id: 'chapter1', label: 'Ch 1 · Signals' },
     { id: 'simulator', label: 'Ch 2 · AM Lab' },
-    { id: 'chapter3', label: 'Ch 3 · FM Lab' },
+    { id: 'chapter3', label: 'Ch 3 · Angle Mod' },
     { id: 'channel', label: 'Practical Channel Effects' },
     { id: 'comparison', label: 'Comparison' },
     { id: 'experiments', label: 'Experiments' },
@@ -776,7 +776,15 @@ export default function App() {
             isSignalConnectedToComm={params.messageSource === 'chapter1-handoff'}
           />
         ) : activeSection === 'chapter3' ? (
-          <FmLab key={fmResetKey} />
+          <FmLab
+            key={fmResetKey}
+            chapter2Signals={{
+              am: activeMessageAm,
+              fm: activeMessageFm,
+              ac: params.ac,
+              fc: params.fc,
+            }}
+          />
         ) : activeSection === 'channel' ? (
           <PracticalChannelTab
             params={params}
