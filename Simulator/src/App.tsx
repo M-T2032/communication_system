@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Pause, Play, RotateCcw, ZoomIn, ZoomOut } from 'lucide-react';
 import { CarrierRecoveryPanel } from './components/CarrierRecoveryPanel';
 import { Chapter1Lab } from './components/chapter1/Chapter1Lab';
-import { FmLab } from './components/chapter3/FmLab';
+import { FmLab } from './components/FmLab';
 import { ComparisonPanel } from './components/ComparisonPanel';
 import { ControlDeck } from './components/ControlDeck';
 import { DetectorSchematic } from './components/DetectorSchematic';
